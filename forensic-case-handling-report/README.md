@@ -33,6 +33,25 @@ forensic-case-handling-report/
     ├── 02-working-copy-created-hashes-match.png
     ├── ...
     └── 21-final-integrity-verification-all-ok.png
+ICDFA_Forensic_Investigation/
+├── ICDFA_Final_Forensic_Report.pdf        # final written report (15 pages)
+├── ICDFA_Forensic_Investigation.aut       # Autopsy case file
+├── autopsy.db                             # Autopsy case database
+├── Export/                                # files exported from Autopsy
+│   ├── Income.xls                         # MD5 6a2e65af…  SHA-256 8d7cd720…
+│   └── Billing Letter.doc                 # deleted file, MD5 9fe241d0…
+├── Log/                                   # Autopsy application logs
+│   ├── autopsy.log.0
+│   ├── autopsy.log.1
+│   └── autopsy.log.2
+├── Reports/
+│   └── ICDFA_Forensic_Investigation HTML Report 12-04-2026-14-19-18/
+│       └── report.html                    # Autopsy HTML report (open this first)
+├── ModuleOutput/                          # ingest-module output (keyword index, PhotoRec carver)
+├── logs/                                  # Sleuth Kit + hash logs (add from WSL)
+├── recovered/                             # icat / blkcat / tsk_recover output (add from WSL)
+└── screenshots/                           # numbered evidence screenshots (21)
+```
 ```
 
 Screenshots are numbered in the order the work was performed, with descriptive filenames so each is self-explanatory in a GitHub repo browser.
