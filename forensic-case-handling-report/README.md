@@ -51,7 +51,7 @@ ICDFA_Forensic_Investigation/
 ├── logs/                                  # Sleuth Kit + hash logs (add from WSL)
 ├── recovered/                             # icat / blkcat / tsk_recover output (add from WSL)
 └── screenshots/                           # numbered evidence screenshots (21)
-```
+
 ```
 
 Screenshots are numbered in the order the work was performed, with descriptive filenames so each is self-explanatory in a GitHub repo browser.
