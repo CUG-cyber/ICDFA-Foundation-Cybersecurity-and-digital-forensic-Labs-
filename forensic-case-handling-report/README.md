@@ -1,6 +1,6 @@
-# Digital Forensics Case Handling — Autopsy & The Sleuth Kit Analysis of a FAT12 Disk Image
+# Digital Forensics Case Handling - Autopsy & The Sleuth Kit Analysis of a FAT12 Disk Image
 
-A forensically sound examination of an instructor-provided raw disk image (`Ch01InChap01.dd`), covering evidence acquisition, integrity preservation, deleted-file identification, metadata review, keyword searching, file extraction by three independent methods, and post-examination hash verification — using **Autopsy 4.23.1** (GUI) and **The Sleuth Kit 4.12.1** (command line) cross-checked against each other.
+A forensically sound examination of an instructor-provided raw disk image (`Ch01InChap01.dd`), covering evidence acquisition, integrity preservation, deleted-file identification, metadata review, keyword searching, file extraction by three independent methods, and post-examination hash verification - using **Autopsy 4.23.1** (GUI) and **The Sleuth Kit 4.12.1** (command line) cross-checked against each other.
 
 > 🎓 **Context:** ICDFA digital forensics practical (examination dates 3–4 December 2026, evidence ID `E001`). The image is an authorised training image; all work was done on a separate working copy, with outputs written to dedicated folders. Apparent credentials in the source data were not used or reproduced, and customer names in the spreadsheet screenshot are redacted.
 
