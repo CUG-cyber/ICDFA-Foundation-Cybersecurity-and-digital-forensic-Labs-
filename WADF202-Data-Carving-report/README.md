@@ -109,9 +109,7 @@ On `Ch01InChap01.dd`: `img_stat` showed a raw 1,474,560-byte image with 512-byte
 ![img_stat, mmls and fsstat](screenshots/08-sleuthkit-img-stat-mmls-fsstat-fat12.png)
 ![FAT12 layout and directory listing](screenshots/09-sleuthkit-fat12-layout-and-fls-listing.png)
 
-### A mistake, documented rather than hidden
 
-The first `icat` and `blkcat` attempts failed with *"Missing image name and/or address"* because the inode and sector operands were omitted.
 
 ![icat — first attempt, missing address](screenshots/10-icat-first-attempt-missing-address-error.png)
 ![blkcat — first attempt, missing address](screenshots/11-blkcat-first-attempt-missing-address-error.png)
