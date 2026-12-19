@@ -1,6 +1,0 @@
-IMAGE FILE INFORMATION
---------------------------------------------
-Image Type: raw
-
-Size in bytes: 124780544
-Sector size:	512

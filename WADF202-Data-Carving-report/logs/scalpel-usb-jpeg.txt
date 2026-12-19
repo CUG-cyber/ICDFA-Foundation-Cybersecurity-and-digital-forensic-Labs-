@@ -1,16 +1,0 @@
-
-Opening target "/home/kali/WADF202-Data-Carving/working/usb/120M/usb_fat_carving.001"
-
-Scalpel version 1.60
-Written by Golden G. Richard III, based on Foremost 0.69.
-Image file pass 1/2.
-working/usb/120M/usb_fat_carving.001:   8.4% |          |   10.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  16.8% |*         |   20.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  25.2% |**        |   30.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  33.6% |***       |   40.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  42.0% |****      |   50.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  50.4% |*****     |   60.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  58.8% |*****     |   70.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  67.2% |******    |   80.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  75.6% |*******   |   90.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  84.0% |********  |  100.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  92.4% |********* |  110.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001: 100.0% |**********|  119.0 MB    00:00 ETAAllocating work queues...
-Work queues allocation complete. Building carve lists...
-Carve lists built.  Workload:
-jpg with header "\xff\xd8\xff\x3f\x3f\x3f\x45\x78\x69\x66" and footer "\xff\xd9" --> 8 files
-jpg with header "\xff\xd8\xff\x3f\x3f\x3f\x4a\x46\x49\x46" and footer "\xff\xd9" --> 9 files
-Carving files from image.
-Image file pass 2/2.
-working/usb/120M/usb_fat_carving.001:   8.4% |          |   10.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  16.8% |*         |   20.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  25.2% |**        |   30.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001:  33.6% |***       |   40.0 MB    00:00 ETAworking/usb/120M/usb_fat_carving.001: 100.0% |**********|  119.0 MB    00:00 ETAProcessing of image file complete. Cleaning up...
-Done.
-Scalpel is done, files carved = 17, elapsed = 0 seconds.
